@@ -31,4 +31,5 @@ API REST con paginación, filtros, ordenamiento y estructura HATEOAS sobre Postg
 ## Contacto
 
 - 🌐 Portafolio: [g1i2s.github.io/-portfolio.](https://g1i2s.github.io/-portfolio./)
+- 💼 LinkedIn: [linkedin.com/in/gisela-astudillo](https://www.linkedin.com/in/gisela-astudillo/)
 - ✉️ Correo: [giselaastudillo50@gmail.com](mailto:giselaastudillo50@gmail.com)
