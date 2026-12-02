@@ -1,0 +1,32 @@
+# Mantiene despiertos los backends de mis demos en Render (plan gratuito),
+# para que quien visite Letra Viva o Luxury Resort no tenga que esperar
+# a que el servidor arranque.
+#
+# Render apaga los servicios gratuitos tras 15 minutos sin visitas y da
+# 750 horas gratis al mes, así que solo se mantienen activos en horario
+# hábil: lunes a viernes, de 9:00 a 21:00 hora de Chile (aprox. 550 h/mes
+# entre los dos servicios).
+#
+# GitHub usa la hora UTC: 12:00–23:59 UTC = 9:00–20:59 en Chile (horario de verano).
+
+name: Mantener demos activas
+
+on:
+  schedule:
+    - cron: "*/10 12-23 * * 1-5"
+  workflow_dispatch: # permite ejecutarlo a mano desde la pestaña Actions
+
+jobs:
+  despertar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Despertar backends
+        run: |
+          for url in \
+            "https://letra-viva-backend.onrender.com/" \
+            "https://luxury-resort-backend.onrender.com/"
+          do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 90 "$url" || echo "sin respuesta")
+            echo "$url -> $code"
+          done
