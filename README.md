@@ -9,10 +9,10 @@ Construyo aplicaciones web completas: desde el prototipo en Figma hasta la API, 
 
 ## Tecnologías
 
-**Frontend:** HTML · CSS · JavaScript · React · React Router · Bootstrap
-**Backend:** Node.js · Express · PostgreSQL · JWT · bcrypt
-**Herramientas:** Git · GitHub · Jest · Vercel · Render · Neon
-**Diseño:** Figma · investigación de usuarios · wireframes y prototipos
+- **Frontend:** HTML · CSS · JavaScript · React · React Router · Bootstrap
+- **Backend:** Node.js · Express · PostgreSQL · JWT · bcrypt
+- **Herramientas:** Git · GitHub · Jest · Vercel · Render · Neon
+- **Diseño:** Figma · investigación de usuarios · wireframes y prototipos
 
 ## Proyectos destacados
 
